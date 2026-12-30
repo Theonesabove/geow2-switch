@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The AppStream entry for Linux software centres (the Flatpak, Discover).
+     Installed by GEOW2_UNIX_LAYOUT; one <release> per CHANGELOG.md section. -->
+<component type="desktop-application">
+  <id>com.geow2.geow2</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>geow2</name>
+  <summary>Geometry Wars: Retro Evolved 2 port</summary>
+  <developer id="com.geow2">
+    <name>Derek Quenneville</name>
+  </developer>
+  <description>
+    <p>
+      A native port of Geometry Wars: Retro Evolved 2 (Xbox 360, Xbox Live Arcade, 2008), rebuilt from
+      reverse engineering of the original executable. It plays the original's six modes (Deadline, King,
+      Evolved, Pacifism, Waves and Sequence), its menus, local score boards and achievements, and local
+      multiplayer for up to four players, at any resolution.
+    </p>
+    <p>
+      geow2 contains no game data. It needs your own copy of the Xbox Live Arcade release (title ID 584108FF,
+      version 0x102): on first start it asks for the package and makes its data folder from it.
+    </p>
+    <p>
+      geow2 is an unofficial project, not affiliated with or endorsed by Activision, Bizarre Creations or
+      Microsoft. Geometry Wars is a trademark of Activision Publishing, Inc.
+    </p>
+  </description>
+  <launchable type="desktop-id">com.geow2.geow2.desktop</launchable>
+  <url type="homepage">https://geow2.com</url>
+  <url type="bugtracker">https://github.com/techknight/geow2/issues</url>
+  <url type="vcs-browser">https://github.com/techknight/geow2</url>
+  <categories>
+    <category>Game</category>
+    <category>ArcadeGame</category>
+  </categories>
+  <keywords>
+    <keyword>twin-stick</keyword>
+    <keyword>shooter</keyword>
+    <keyword>arcade</keyword>
+    <keyword>Xbox Live Arcade</keyword>
+  </keywords>
+  <branding>
+    <color type="primary" scheme_preference="light">#9fb7ff</color>
+    <color type="primary" scheme_preference="dark">#1a2a6e</color>
+  </branding>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-fantasy">mild</content_attribute>
+  </content_rating>
+  <supports>
+    <control>gamepad</control>
+    <control>keyboard</control>
+  </supports>
+  <recommends>
+    <display_length compare="ge">768</display_length>
+  </recommends>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Evolved: snakes and gravity wells on the warped grid</caption>
+      <image>https://geow2.com/media/screens/evolved.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Deadline: the last seconds of a three-minute game</caption>
+      <image>https://geow2.com/media/screens/deadline.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>King: firing only from inside the zones</caption>
+      <image>https://geow2.com/media/screens/king.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Pacifism: no weapons, only gates</caption>
+      <image>https://geow2.com/media/screens/pacifism.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Waves: walls of rockets</caption>
+      <image>https://geow2.com/media/screens/waves.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Sequence: one of twenty set levels</caption>
+      <image>https://geow2.com/media/screens/sequence.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Local multiplayer: three players in versus</caption>
+      <image>https://geow2.com/media/screens/multiplayer.jpg</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="1.2.6" date="2026-10-29">
+      <description>
+        <p>Keyboard: holding Escape no longer closes the pause menu it just opened, and holding Enter or Escape in the setup window no longer carries on to the next screen.</p>
+      </description>
+    </release>
+    <release version="1.2.5" date="2026-10-29">
+      <description>
+        <p>Online scores: the group's boards from the last sync are kept, so a game started without a connection still shows your friends' scores.</p>
+      </description>
+    </release>
+    <release version="1.2.4" date="2026-10-22">
+      <description>
+        <p>Controls: the controller picture now fits above the four rows, and the list keeps its width when the Pacifism stick changes.</p>
+      </description>
+    </release>
+    <release version="1.2.2" date="2026-10-21">
+      <description>
+        <p>Help and options, Controls: "In Pacifism, move using" puts Pacifism's movement on the left or right stick.
+        The Settings item is now called "Smooth motion above 60 Hz".</p>
+      </description>
+    </release>
+    <release version="1.2.1" date="2026-10-21">
+      <description>
+        <p>Setup accepts a data folder made on another computer: it checks the files again and copies the sound, so
+        FFmpeg is not needed.</p>
+      </description>
+    </release>
+    <release version="1.2.0" date="2026-10-21">
+      <description>
+        <p>Smooth motion on displays faster than 60 Hz (the Steam Deck OLED at 90 Hz, 120 and 144 Hz monitors):
+        the frames between the game's 60 steps a second are drawn in between. The game itself is unchanged; Settings
+        turns it off.</p>
+      </description>
+    </release>
+    <release version="1.1.4" date="2026-10-21">
+      <description>
+        <p>The original's hidden debug camera (BACK + RB); a destroyed ship's shots still in flight no longer
+        score; the pause menu's background holds still; the version on the Online scores screen.</p>
+      </description>
+    </release>
+    <release version="1.1.3" date="2026-10-20">
+      <description>
+        <p>Leaderboards with the original's cursor and paging; Next Friend and Personal Best at the top right with
+        a score server; online scores sturdier and a long history synced in parts.</p>
+      </description>
+    </release>
+    <release version="1.1.2" date="2026-10-20">
+      <description>
+        <p>Online scores: the Single Player tiles show the group's best six for each mode, and the server's address
+        can be pasted.</p>
+      </description>
+    </release>
+    <release version="1.1.1" date="2026-10-20">
+      <description>
+        <p>Installable from geow2.com with Flatpak, with updates through the software centre.</p>
+      </description>
+    </release>
+    <release version="1.1.0" date="2026-10-20">
+      <description>
+        <p>Optional online scores with a score server for your group of friends: high scores, unlocked modes and
+        achievements shared between your devices, and the group's boards in the game. Setup inside the game,
+        with a gamepad. The mode select menu keeps the mode just played selected.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-10-17">
+      <description>
+        <p>The first release: all six modes, the front end, local score boards and achievements, and local
+        multiplayer for up to four players.</p>
+      </description>
+    </release>
+  </releases>
+</component>
